@@ -1,0 +1,4 @@
+# External dependencies for the sklearn-backed model
+scikit-learn>=1.2
+numpy
+joblib
